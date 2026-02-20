@@ -1,0 +1,5 @@
+Charges_Segment,Customer_Count,Customer_Percentage,Churn_Rate,Churned_Customers,Avg_Tenure,Avg_Total_Charges
+High ($71-100),2681,38.07,0.38,1014,31.62,2720.54
+Low (<=$30),1653,23.47,0.1,162,29.04,634.44
+Medium ($31-70),1807,25.66,0.24,440,26.62,1467.39
+Very High (>$100),902,12.81,0.28,253,52.23,5612.08

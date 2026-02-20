@@ -1,0 +1,6 @@
+Tenure_Segment,Customer_Count,Customer_Percentage,Churn_Rate,Churned_Customers,Avg_Monthly_Charges,Avg_Total_Charges
+0-12 months(New),2186,31.04,0.47,1037,56.1,275.23
+13-24 months,1024,14.54,0.29,294,61.36,1126.26
+25-48 months,1594,22.63,0.2,325,65.93,2390.45
+49-60 months,832,11.81,0.14,120,70.55,3848.13
+60+ months (Loyal),1407,19.98,0.07,93,75.95,5180.67
